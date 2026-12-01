@@ -77,29 +77,71 @@ export const EQUIPMENT_INVENTORY: EquipmentInventory[] = [
 
 export const PROJECTS_DATA: Project[] = [
   {
-    id: 'vlora-airport-scaffolding',
-    name: 'Facade Scaffolding',
-    nameAl: 'Skeleri Fasade',
-    location: 'Vlorë International Airport',
-    year: '2023 - 2024',
+    id: 'powatec-aluminum-formwork-2026',
+    name: 'POWATEC Complex',
+    nameAl: 'Kompleksi POWATEC',
+    location: 'Shqipëri',
+    year: '2026 - Në vazhdim',
     category: 'Infrastructure',
-    shortDescription: 'Deployment of specialized facade scaffolding for terminal buildings and auxiliary infrastructure at Vlora Airport.',
-    shortDescriptionAl: 'Vendosja e skelerisë së fasadës për ndërtesat e aeroportit dhe strukturat përbërëse në Aeroportin e Vlorës.',
-    fullDescription: 'Capo Construction deployed certified 15,000 m² system scaffolding at the new Vlora International Airport terminal. The project required high-altitude stability, debris containment netting, and strict airport security safety protocols.',
-    fullDescriptionAl: 'Capo Construction vendosi skeleri fasade të certifikuar në ndërtesat përbërëse të Aeroportit të ri Ndërkombëtar të Vlorës. Projekti kërkoi stabilitet të lartë në lartësi, rrjeta mbrojtëse dhe protokolle strikte sigurie.',
+    shortDescription: 'Ongoing structural construction project using aluminum panel formwork systems, heavy rebar reinforcement, and precision concrete pouring.',
+    shortDescriptionAl: 'Projekt aktual në ndërtim duke përdorur sisteme me panele alumini, struktura për betonime dhe armatura me panele alumini.',
+    fullDescription: 'Executed in collaboration with POWATEC Construction starting in 2026 and currently ongoing. Capo Construction is delivering heavy structural concrete works utilizing modular aluminum panel formwork systems, high-load vertical steel bracing frames, foundation slabs, and precision rebar reinforcement.',
+    fullDescriptionAl: 'Projekt në bashkëpunim me POWATEC Construction i nisur në vitin 2026 dhe ende në ndërtim e sipër. Capo Construction po realizon struktura betoni duke përdorur sisteme me panele alumini, struktura për betonime me armatura paneli alumini, mbështetëse të rënda vertikale dhe punime armatimi hekuri.',
     specs: [
-      'Airport Terminal facade access framing',
-      'High-altitude safety mesh & staging platforms',
-      'European safety certification compliance',
-      'Rapid assembly & multi-structure coverage'
+      'Modular aluminum panel formwork systems',
+      'Concrete pouring structures with aluminum panel reinforcement',
+      'Heavy vertical steel bracing & retaining wall support',
+      'Foundation slabs, pile rings & rebar cage assembly'
     ],
     specsAl: [
-      'Strukturë skeleri për terminalin e aeroportit',
-      'Platforma pune me siguri të lartë në lartësi',
-      'Përputhshmëri me certifikimet europiane të sigurisë',
-      'Montim i shpejtë dhe mbulim i disa objekteve'
+      'Përdorim i sistemeve me panele alumini',
+      'Struktura për betonime me armatura paneli alumini',
+      'Mbështetëse të rënda vertikale për mure mbajtëse',
+      'Pllaka themeli, unaza dhe montim armaturash hekuri'
     ],
-    client: 'Vlora Airport Infrastructure Consortium',
+    client: 'POWATEC Construction',
+    image: '/images/powatec/powatec_01.jpeg',
+    galleryImages: [
+      '/images/powatec/powatec_01.jpeg',
+      '/images/powatec/powatec_02.jpeg',
+      '/images/powatec/powatec_03.jpeg',
+      '/images/powatec/powatec_04.jpeg',
+      '/images/powatec/powatec_05.jpeg',
+      '/images/powatec/powatec_06.jpeg',
+      '/images/powatec/powatec_08.jpeg',
+      '/images/powatec/powatec_09.jpeg',
+      '/images/powatec/powatec_10.jpeg',
+      '/images/powatec/powatec_12.jpeg',
+      '/images/powatec/powatec_13.jpeg',
+      '/images/powatec/powatec_14.jpeg',
+      '/images/powatec/powatec_15.jpeg'
+    ],
+    featured: true
+  },
+  {
+    id: '5d-konstruksion-scaffolding-tirana',
+    name: '5D Konstruksion 5-Tower Scaffolding Complex',
+    nameAl: 'Kompleksi i 5D Konstruksion – Skeleri Fasade (5 Pallate)',
+    location: 'Tiranë',
+    year: '2024 - me vazhdim',
+    category: 'Infrastructure',
+    shortDescription: 'Full 15,000 m² system scaffolding coverage for 5 multi-story residential towers in Tirana.',
+    shortDescriptionAl: 'Mbulim i plotë me skeleri fasade për 5 pallate banimi me shumë kate në Tiranë.',
+    fullDescription: 'Capo Construction installed certified facade scaffolding covering 5 major multi-story apartment towers for 5D Konstruksion in Tirana. Provides complete safety nets, staging walkways, and exterior restoration access.',
+    fullDescriptionAl: 'Capo Construction vendosi skeleri fasade të certifikuar për 5 pallate të mëdha banimi të kompleksit 5D Konstruksion në Tiranë. Siguron rrjeta mbrojtëse dhe platforma pune.',
+    specs: [
+      '15,000 m² scaffolding system deployment',
+      'Coverage for 5 high-rise apartment towers',
+      'Safety netting & high-altitude staging',
+      'Active project execution in Tirana'
+    ],
+    specsAl: [
+      'Montim i 15,000 m² sistem skelerish',
+      'Mbulim i 5 pallateve me shumë kate',
+      'Rrjeta sigurie dhe platforma lartësie',
+      'Punime aktive në Tiranë'
+    ],
+    client: '5D Konstruksion',
     image: '/images/pdf_images/extracted_p25_img1.jpeg',
     galleryImages: [
       '/images/pdf_images/extracted_p25_img1.jpeg',
@@ -356,36 +398,33 @@ export const PROJECTS_DATA: Project[] = [
     featured: false
   },
   {
-    id: '5d-konstruksion-scaffolding-tirana',
-    name: '5D Konstruksion 5-Tower Scaffolding Complex',
-    nameAl: 'Kompleksi i 5D Konstruksion – Skeleri Fasade (5 Pallate)',
-    location: 'Tiranë',
-    year: '2024 - me vazhdim',
+    id: 'vlora-airport-scaffolding',
+    name: 'Vlorë International Airport',
+    nameAl: 'Vlorë International Airport',
+    location: 'Vlorë International Airport',
+    year: '2023 - 2024',
     category: 'Infrastructure',
-    shortDescription: 'Full 15,000 m² system scaffolding coverage for 5 multi-story residential towers in Tirana.',
-    shortDescriptionAl: 'Mbulim i plotë me skeleri fasade për 5 pallate banimi me shumë kate në Tiranë.',
-    fullDescription: 'Capo Construction installed certified facade scaffolding covering 5 major multi-story apartment towers for 5D Konstruksion in Tirana. Provides complete safety nets, staging walkways, and exterior restoration access.',
-    fullDescriptionAl: 'Capo Construction vendosi skeleri fasade të certifikuar për 5 pallate të mëdha banimi të kompleksit 5D Konstruksion në Tiranë. Siguron rrjeta mbrojtëse dhe platforma pune.',
+    shortDescription: 'Deployment of specialized facade scaffolding for terminal buildings and auxiliary infrastructure at Vlora Airport.',
+    shortDescriptionAl: 'Vendosja e skelerisë së fasadës për ndërtesat e aeroportit dhe strukturat përbërëse në Aeroportin e Vlorës.',
+    fullDescription: 'Capo Construction deployed certified 15,000 m² system scaffolding at the new Vlora International Airport terminal. The project required high-altitude stability, debris containment netting, and strict airport security safety protocols.',
+    fullDescriptionAl: 'Capo Construction vendosi skeleri fasade të certifikuar në ndërtesat përbërëse të Aeroportit të ri Ndërkombëtar të Vlorës. Projekti kërkoi stabilitet të lartë në lartësi, rrjeta mbrojtëse dhe protokolle strikte sigurie.',
     specs: [
-      '15,000 m² scaffolding system deployment',
-      'Coverage for 5 high-rise apartment towers',
-      'Safety netting & high-altitude staging',
-      'Active project execution in Tirana'
+      'Airport Terminal facade access framing',
+      'High-altitude safety mesh & staging platforms',
+      'European safety certification compliance',
+      'Rapid assembly & multi-structure coverage'
     ],
     specsAl: [
-      'Montim i 15,000 m² sistem skelerish',
-      'Mbulim i 5 pallateve me shumë kate',
-      'Rrjeta sigurie dhe platforma lartësie',
-      'Punime aktive në Tiranë'
+      'Strukturë skeleri për terminalin e aeroportit',
+      'Platforma pune me siguri të lartë në lartësi',
+      'Përputhshmëri me certifikimet europiane të sigurisë',
+      'Montim i shpejtë dhe mbulim i disa objekteve'
     ],
-    client: '5D Konstruksion',
+    client: 'Vlora Airport Infrastructure Consortium',
     image: '/images/pdf_images/extracted_p28_img2.jpeg',
     galleryImages: [
       '/images/pdf_images/extracted_p28_img2.jpeg',
-      '/images/pdf_images/extracted_p29_img3.jpeg',
-      '/images/pdf_images/extracted_p29_img4.jpeg',
-      '/images/pdf_images/extracted_p29_img1.jpeg',
-      '/images/pdf_images/extracted_p28_img1.jpeg'
+      '/images/pdf_images/extracted_p29_img1.jpeg'
     ],
     featured: false
   },
