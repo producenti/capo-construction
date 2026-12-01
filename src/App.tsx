@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import Lenis from 'lenis';
+import { Analytics } from '@vercel/analytics/react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { AboutSection } from './components/AboutSection';
@@ -11,12 +12,32 @@ import { Footer } from './components/Footer';
 import { OpeningScreen } from './components/OpeningScreen';
 import { CareersSection } from './components/CareersSection';
 import { ProjectSlideshow } from './components/ProjectSlideshow';
+import { CookieBanner, type CookieConsentValue } from './components/CookieBanner';
+
+const COOKIE_STORAGE_KEY = 'capo_cookie_consent';
 
 export function App() {
   const [activeSection, setActiveSection] = useState('hero');
   const [isCareersVisible, setIsCareersVisible] = useState(false);
   const [isAboutVisible, setIsAboutVisible] = useState(false);
+  const [cookieConsent, setCookieConsent] = useState<CookieConsentValue>(() => {
+    try {
+      const saved = localStorage.getItem(COOKIE_STORAGE_KEY);
+      return saved === 'accepted' ? 'accepted' : null;
+    } catch {
+      return null;
+    }
+  });
   const lenisRef = useRef<Lenis | null>(null);
+
+  const handleAcceptCookies = () => {
+    try {
+      localStorage.setItem(COOKIE_STORAGE_KEY, 'accepted');
+    } catch {
+      // ignore storage restrictions
+    }
+    setCookieConsent('accepted');
+  };
 
   useEffect(() => {
     // Initialize Apple-like Lenis smooth scroll inertia
@@ -119,6 +140,11 @@ export function App() {
 
       {/* Minimal Footer */}
       <Footer />
+      <CookieBanner
+        consent={cookieConsent}
+        onAccept={handleAcceptCookies}
+      />
+      <Analytics />
     </div>
   );
 }

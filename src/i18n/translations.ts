@@ -127,6 +127,12 @@ export interface TranslationDictionary {
     rights: string;
     backToTop: string;
   };
+  cookies: {
+    title: string;
+    descPrefix: string;
+    policyLabel: string;
+    accept: string;
+  };
 }
 
 export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
@@ -315,6 +321,12 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       downloadPdf: 'Download Official Catalog (PDF)',
       rights: 'CAPO CONSTRUCTION SH.P.K. All rights reserved.',
       backToTop: 'Back to top'
+    },
+    cookies: {
+      title: 'We use Cookies',
+      descPrefix: 'We use cookies to enhance your browsing experience. By continuing, you agree to our ',
+      policyLabel: 'Cookie Policy.',
+      accept: 'Accept cookies'
     }
   },
   AL: {
@@ -502,6 +514,12 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       downloadPdf: 'Shkarko Katalogun Zyrtar (PDF)',
       rights: 'CAPO CONSTRUCTION SH.P.K. Të gjitha të drejtat të rezervuara.',
       backToTop: 'Kthehu lart'
+    },
+    cookies: {
+      title: 'Ne përdorim Cookies',
+      descPrefix: 'Ne përdorim cookies për të përmirësuar përvojën tuaj të shfletimit. Duke vazhduar, ju pranoni ',
+      policyLabel: 'Politikën tonë të Cookies.',
+      accept: 'Prano cookies'
     }
   }
 };
