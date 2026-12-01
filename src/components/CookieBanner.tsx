@@ -26,9 +26,35 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({ consent, onAccept })
 
   useEffect(() => {
     if (consent !== null) return;
-    // Wait until the OpeningScreen intro curtain finishes fading out
-    const timer = setTimeout(() => setReady(true), 2300);
-    return () => clearTimeout(timer);
+
+    const checkPosition = () => {
+      const projectsEl = document.getElementById('projects');
+      if (!projectsEl) return false;
+      const rect = projectsEl.getBoundingClientRect();
+      // Trigger once the visitor scrolls past Rreth Nesh into section 02 (#projects)
+      if (rect.top <= window.innerHeight * 0.78) {
+        setReady(true);
+        return true;
+      }
+      return false;
+    };
+
+    const onScroll = () => {
+      if (checkPosition()) {
+        window.removeEventListener('scroll', onScroll);
+      }
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    // Handle reload directly at/past section 02 after OpeningScreen finishes
+    const initialTimer = setTimeout(() => {
+      checkPosition();
+    }, 2400);
+
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      clearTimeout(initialTimer);
+    };
   }, [consent]);
 
   const isVisible = consent === null && ready;
