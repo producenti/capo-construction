@@ -23,6 +23,7 @@ export interface TranslationDictionary {
     btnDownloadCatalog: string;
     stat1: string;
     stat2: string;
+    statConcrete: string;
     stat3: string;
     stat4: string;
     stat4Value: string;
@@ -158,7 +159,8 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       btnContact: 'Contact Us',
       btnDownloadCatalog: 'Download Official PDF CV',
       stat1: 'Years Experience',
-      stat2: 'Scaffolding Fleet',
+      stat2: 'Scaffolding Installed',
+      statConcrete: 'Rebar & Concrete Poured for 2026',
       stat3: 'Major Infrastructure',
       stat4: 'Active Operations',
       stat4Value: 'Since 2001'
@@ -351,7 +353,8 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       btnContact: 'Na Kontaktoni',
       btnDownloadCatalog: 'Shkarko Katalogun Zyrtar (PDF CV)',
       stat1: 'Vjet Përvojë',
-      stat2: 'Kapacitet Skelash',
+      stat2: 'Skeleri e vendosur',
+      statConcrete: 'Armaturë dhe Betone të hedhura për 2026',
       stat3: 'Projekte Infrastrukture',
       stat4: 'Operacione me Inovacion',
       stat4Value: 'Që nga 2001'

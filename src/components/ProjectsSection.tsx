@@ -138,12 +138,21 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onNavigateCont
                 className="w-full py-5 sm:py-6 flex items-center justify-between gap-4 sm:gap-6 text-left group cursor-pointer"
               >
                 <div className="flex items-center gap-4 sm:gap-6 min-w-0">
-                  <div className="w-20 h-14 sm:w-28 sm:h-18 md:w-32 md:h-20 rounded-xl overflow-hidden border border-white/10 bg-neutral-900 shrink-0">
-                    <img
-                      src={project.image}
-                      alt={isAl ? project.nameAl : project.name}
-                      className="w-full h-full object-cover object-center filter contrast-[1.05] group-hover:scale-105 transition-transform duration-500 ease-out"
-                    />
+                  <div className="w-20 h-14 sm:w-28 sm:h-18 md:w-32 md:h-20 rounded-xl overflow-hidden border border-white/10 bg-neutral-900 shrink-0 flex items-center justify-center">
+                    {project.image ? (
+                      <img
+                        src={project.image}
+                        alt={isAl ? project.nameAl : project.name}
+                        className="w-full h-full object-cover object-center filter contrast-[1.05] group-hover:scale-105 transition-transform duration-500 ease-out"
+                      />
+                    ) : (
+                      <span
+                        className="text-2xl sm:text-3xl font-condensed text-outline-red select-none leading-none tracking-tight"
+                        style={{ WebkitTextStroke: '1px #DB192E' }}
+                      >
+                        {String(index + 1).padStart(2, '0')}
+                      </span>
+                    )}
                   </div>
                   <div className="min-w-0">
                     <span className="block text-lg sm:text-2xl md:text-3xl font-semibold tracking-tight text-white group-hover:text-neutral-300 transition-colors leading-snug">

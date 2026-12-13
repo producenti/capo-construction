@@ -119,6 +119,62 @@ export const PROJECTS_DATA: Project[] = [
     featured: true
   },
   {
+    id: 'rolling-hills-liqeni-knauf-2026',
+    name: 'Knauf Plastering Works – Rolling Hills Liqeni',
+    nameAl: 'Punime suvatimi me materiale Knauf',
+    location: 'Rolling Hills Liqeni, Farkë',
+    year: '2026 - Në vazhdim',
+    category: 'Residential & Villas',
+    shortDescription: 'Ongoing interior plastering and finishing works using certified Knauf materials at Rolling Hills Liqeni in Farkë.',
+    shortDescriptionAl: 'Punime suvatimi në zhvillim me materiale të certifikuara Knauf në kompleksin Rolling Hills Liqeni, Farkë.',
+    fullDescription: 'Started in 2026 and currently ongoing at Rolling Hills Liqeni in Farkë, Capo Construction is executing high-precision interior plastering and wall finishing works using certified Knauf systems and materials to meet modern residential quality standards.',
+    fullDescriptionAl: 'Projekt i nisur në vitin 2026 dhe aktualisht në vazhdim në Rolling Hills Liqeni, Farkë. Capo Construction po realizon punime suvatimi me materiale të certifikuara Knauf, duke garantuar nivelim preciz, cilësi të lartë dhe standarde bashkëkohore ndërtimi.',
+    specs: [
+      'Certified Knauf plastering materials and systems',
+      'High-precision interior wall and surface leveling',
+      'Thermal and acoustic interior finish preparation',
+      'Active execution at Rolling Hills Liqeni, Farkë'
+    ],
+    specsAl: [
+      'Punime suvatimi me materiale të certifikuara Knauf',
+      'Nivelim dhe rifiniturë precize e sipërfaqeve të brendshme',
+      'Përgatitje me standarde të larta termike dhe akustike',
+      'Punime aktive në Rolling Hills Liqeni, Farkë'
+    ],
+    client: 'Rolling Hills Liqeni',
+    image: '',
+    galleryImages: [],
+    featured: true
+  },
+  {
+    id: 'skeleri-pallati-2t-2026',
+    name: '2T Building Facade Scaffolding',
+    nameAl: 'Skeleri Pallati 2T',
+    location: 'Shqipëri',
+    year: '2026 - Në vazhdim',
+    category: 'Infrastructure',
+    shortDescription: 'Ongoing certified facade scaffolding installation and safety platforms for the 2T residential building.',
+    shortDescriptionAl: 'Montim dhe vendosje e skelerisë së fasadës në zhvillim për Pallatin 2T.',
+    fullDescription: 'Started in 2026 and currently ongoing in partnership with 2T, Capo Construction is deploying European-certified facade scaffolding, protective safety netting, and elevated working platforms for the 2T multi-story building.',
+    fullDescriptionAl: 'Projekt i nisur në vitin 2026 dhe aktualisht në vazhdim në bashkëpunim me kompaninë 2T. Capo Construction po realizon montimin e skelerisë së fasadës me certifikim europian, rrjeta mbrojtëse sigurie dhe platforma pune në lartësi për Pallatin 2T.',
+    specs: [
+      'European-certified facade scaffolding system',
+      'High-altitude working platforms and safety mesh',
+      'Multi-story exterior facade coverage',
+      'Active partnership execution with 2T'
+    ],
+    specsAl: [
+      'Sistem skelerie fasade me certifikim europian',
+      'Platforma pune në lartësi dhe rrjeta mbrojtëse',
+      'Mbulim i plotë i fasadës për pallat me shumë kate',
+      'Ekzekutim aktiv në bashkëpunim me 2T'
+    ],
+    client: '2T SH.P.K',
+    image: '',
+    galleryImages: [],
+    featured: true
+  },
+  {
     id: '5d-konstruksion-scaffolding-tirana',
     name: '5D Konstruksion 5-Tower Scaffolding Complex',
     nameAl: 'Kompleksi i 5D Konstruksion – Skeleri Fasade (5 Pallate)',

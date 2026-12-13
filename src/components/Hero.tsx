@@ -28,7 +28,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
   return (
     <section 
       id="hero" 
-      className="relative min-h-[100dvh] flex flex-col justify-between pt-20 sm:pt-28 md:pt-32 pb-8 sm:pb-10 px-4 sm:px-8 lg:px-12 overflow-hidden bg-[#0A0A0C]"
+      className="relative min-h-[100dvh] flex flex-col justify-between pt-20 sm:pt-28 md:pt-32 pb-10 sm:pb-14 px-4 sm:px-8 lg:px-12 overflow-hidden bg-[#0A0A0C]"
     >
       {/* FULL SCREEN CINEMATIC BACKGROUND VIDEO (No poster - plays directly) */}
       <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
@@ -127,39 +127,37 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
         transition={{ duration: 0.8, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
         className="relative z-10 w-full pt-6 border-t border-white/15"
       >
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 text-left">
+        <div className="grid grid-cols-2 lg:flex lg:items-start lg:justify-evenly gap-6 sm:gap-8 text-center">
           
-          <div className="flex flex-col">
+          <div className="flex flex-col items-center">
             <span className="text-xl sm:text-2xl font-bold font-condensed text-white tracking-wide">
               {isAl ? '25+ VJET' : '25+ YEARS'}
             </span>
-            <span className="text-[11px] font-mono text-neutral-300 uppercase tracking-widest mt-0.5">
+            <span className="text-[11px] font-mono text-neutral-300 uppercase tracking-widest mt-0.5 leading-snug">
               {t.hero.stat1}
             </span>
           </div>
 
-          <div className="flex flex-col">
-            <span className="text-xl sm:text-2xl font-bold font-condensed text-white tracking-wide">15,000 M²</span>
-            <span className="text-[11px] font-mono text-neutral-300 uppercase tracking-widest mt-0.5">
+          <div className="flex flex-col items-center">
+            <span className="text-xl sm:text-2xl font-bold font-condensed text-white tracking-wide">+100,000 M²</span>
+            <span className="text-[11px] font-mono text-neutral-300 uppercase tracking-widest mt-0.5 leading-snug">
               {t.hero.stat2}
             </span>
           </div>
 
-          <div className="flex flex-col">
-            <span className="text-xl sm:text-2xl font-bold font-condensed text-white tracking-wide">
-              {isAl ? '50+ PROJEKTE' : '50+ PROJECTS'}
-            </span>
-            <span className="text-[11px] font-mono text-neutral-300 uppercase tracking-widest mt-0.5">
-              {t.hero.stat3}
+          <div className="flex flex-col items-center">
+            <span className="text-xl sm:text-2xl font-bold font-condensed text-white tracking-wide">1,300 M³</span>
+            <span className="text-[11px] font-mono text-neutral-300 uppercase tracking-widest mt-0.5 leading-snug">
+              {t.hero.statConcrete}
             </span>
           </div>
 
-          <div className="flex flex-col">
+          <div className="flex flex-col items-center">
             <span className="text-xl sm:text-2xl font-bold font-condensed text-white tracking-wide">
-              {isAl ? 'QË NGA 2001' : 'SINCE 2001'}
+              {isAl ? '50+ PROJEKTE' : '50+ PROJECTS'}
             </span>
-            <span className="text-[11px] font-mono text-neutral-300 uppercase tracking-widest mt-0.5">
-              {t.hero.stat4}
+            <span className="text-[11px] font-mono text-neutral-300 uppercase tracking-widest mt-0.5 leading-snug">
+              {t.hero.stat3}
             </span>
           </div>
 
