@@ -480,7 +480,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
     contact: {
       tag: '06 / KËRKESË PËR PROJEKT & KONTAKT',
       titleMain: 'LE TË NDËRTOJMË',
-      titleAccent: 'ÇFARË TË MADHE.',
+      titleAccent: 'DIÇKA TË MADHE.',
       desc: 'Pavarësisht nëse po nisni një tender të madh infrastrukture publike, kompleks banimi me shumë kate ose keni nevojë për përdorim skelash prej 15,000 m², ekipi ynë inxhinierik është gati t’ju konsultojë në çdo territor të Shqipërisë.',
       headquarters: 'Pogradec',
       phone: '+355 69 417 2942 / +355 69 374 8971',
