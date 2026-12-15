@@ -146,7 +146,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
           </div>
 
           <div className="flex flex-col items-center">
-            <span className="text-xl sm:text-2xl font-bold font-condensed text-white tracking-wide">1,300 M³</span>
+            <span className="text-xl sm:text-2xl font-bold font-condensed text-white tracking-wide">5,000 M³</span>
             <span className="text-[11px] font-mono text-neutral-300 uppercase tracking-widest mt-0.5 leading-snug">
               {t.hero.statConcrete}
             </span>
